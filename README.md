@@ -18,6 +18,6 @@ Uploads are matched by the book checksum when present, otherwise by title and au
 Copy the `koreader-wordpress-sync.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open **Tools → WordPress highlights sync → Configure WordPress connection**, then enter the API URL, WordPress username, and Application Password.
 
 - **Upload highlights from current book** creates or updates one WordPress highlight post for the open book.
-- **Download highlights JSON archive** saves all of this WordPress user's synced books under `koreader/koreader-wordpress-sync/`.
+
 
 The downloaded JSON archive does not modify KOReader's local annotation database. The WordPress API requires WordPress REST API authentication and only exposes books created by the authenticated user.
