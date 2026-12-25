@@ -1,0 +1,69 @@
+.title{
+    background-color:grey;
+    height : 50px;
+    text-align:center;
+    vertical-align:middle;
+    padding-top:30px;
+    padding-bottom:10px;
+}
+
+.author{
+     margin-top:-50px;
+    text-align:center;
+
+
+    background-color:orange;
+
+
+}
+
+
+.line{
+
+
+border: none;
+border-top: 2px dashed #333; 
+width: 100%;
+padding-top:20px;
+margin-top:20px;
+margin-bottom:-20px;
+
+}
+
+.text{
+    margin-top:10px;
+    text-align:left;
+    padding-left:10px;
+    padding-right:10px;
+    background-color:white;
+    color:black;
+    padding:20px;
+    padding-bottom:-100px;
+
+
+}
+
+
+.page{
+       text-align:right;
+}
+
+
+.chapter{
+    text-align:left;
+    margin-top:10px;
+
+}
+
+
+.content{
+    margin-top:30px;
+    background-color:lightgrey;
+   color:black;
+   padding:30px;
+
+
+
+
+}
+
