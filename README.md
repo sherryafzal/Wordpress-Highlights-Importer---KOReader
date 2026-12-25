@@ -7,14 +7,9 @@ This KOReader plugin uploads highlights and notes from the currently open book t
 1. Activate the WordPress plugin containing `main-page.php`.
 2. Open **Your Highlights → Manage Options → Import from Koreader** to see the REST API URL.
 3. In your WordPress user profile, create an Application Password for the account KOReader will use. That account needs permission to edit posts. Use HTTPS.
+4. NOTE: your wordpress MUST ALLOW RESTAPI endpoints for this plugin to work. 
 
 The API URL has the form `https://example.com/wp-json/koreader-sync/v1`. If WordPress is installed in a subdirectory, copy the exact URL shown on the settings page.
-
-## REST endpoints
-
-- `POST /books` accepts one standard KOReader JSON export and creates or updates that book.
-- `GET /books` lists the authenticated user's synced books.
-- `GET /books/{id}` returns the stored KOReader JSON for a book.
 
 Uploads are matched by the book checksum when present, otherwise by title and author. A repeated upload replaces that book's stored snapshot rather than appending duplicate entries.
 
