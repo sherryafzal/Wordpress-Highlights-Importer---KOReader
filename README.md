@@ -1,6 +1,6 @@
 # KOReader WordPress Sync
 
-This KOReader plugin uploads highlights and notes from the currently open book to WordPress and downloads the books synced by the authenticated WordPress user as a JSON archive.
+This KOReader plugin uploads highlights and notes from the currently open book to WordPress. Using JSON to upload to your wordpress installation and formats them for publication. USE a Shortcode to publish them.
 
 ## WordPress setup
 
