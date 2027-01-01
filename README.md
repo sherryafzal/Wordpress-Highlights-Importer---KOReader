@@ -41,5 +41,5 @@ VIA ETHEREUM:
 
 VIA Banking Channels (Pakistan)
 
-<div style="text-align: center;"><img width="576" height="719" alt="donations - PKIBAN NAYPAY" src="https://github.com/user-attachments/assets/c1dd8e30-214b-4c77-b434-daf360820391" />
+<div style="text-align: center;"><img width="350" height="425" alt="donations - PKIBAN NAYPAY" src="https://github.com/user-attachments/assets/c1dd8e30-214b-4c77-b434-daf360820391" />
 <p>BANK IBAN : PK33NAYA1234503212008025</p></div>
