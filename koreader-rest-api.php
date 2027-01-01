@@ -1,7 +1,7 @@
 <?php
 
 
-
+ if ( ! defined( 'ABSPATH' ) ) exit;
 
 
 function my_plugin_enqueue_styles() {

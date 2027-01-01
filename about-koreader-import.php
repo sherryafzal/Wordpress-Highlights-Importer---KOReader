@@ -1,3 +1,14 @@
+<?php
+/**
+ * About page content.
+ *
+ * @package KOReader_Highlights
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 
