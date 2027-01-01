@@ -21,3 +21,28 @@ Copy the `koreader-wordpress-sync.koplugin` folder into KOReader's `plugins` dir
 
 
 The downloaded JSON archive does not modify KOReader's local annotation database. The WordPress API requires WordPress REST API authentication and only exposes books created by the authenticated user.
+
+## DONATIONS! Support My Work! 
+
+I need to eat. And drink coffee. Donate money, and see more work! it's pretty simple. Money keeps me going. SO feel free to donate money toward a pizza or two below! Many Thanks!
+
+VIA BITCOIN: 
+<div style="text-align: center;"><img width="323" height="322" alt="donations - bitcoin" src="https://github.com/user-attachments/assets/f8965435-47ec-4ada-ab7d-eadb2f92a673" />
+<p>Address: bc1qglfxc0u776knyp9dqgxyamuxujvz8k7ykdlwts</p></div>
+
+VIA ETHEREUM:
+<div style="text-align: center;"><img width="329" height="322" alt="donations - ethereum" src="https://github.com/user-attachments/assets/87a95cae-9eef-4679-a1f1-cef171f2baf8" />
+<p>Address: 0xB0F3A7828b8eC957F34E6275a4212578700De3D3 </p></div>
+
+
+VIA Banking Channels (Pakistan)
+
+<div style="text-align: center;"><img width="576" height="719" alt="donations - PKIBAN NAYPAY" src="https://github.com/user-attachments/assets/c1dd8e30-214b-4c77-b434-daf360820391" />
+<p>BANK IBAN : PK33NAYA1234503212008025</p></div>
+
+
+
+
+
+
+
