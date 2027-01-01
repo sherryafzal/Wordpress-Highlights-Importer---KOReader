@@ -26,6 +26,12 @@ The downloaded JSON archive does not modify KOReader's local annotation database
 
 I need to eat. And drink coffee. Donate money, and see more work! it's pretty simple. Money keeps me going. SO feel free to donate money toward a pizza or two below! Many Thanks!
 
+Become A Patreon!
+
+<a href="https://www.patreon.com/6129476/join"><img width="343" height="129" alt="patreon" src="https://github.com/user-attachments/assets/8b72a1be-9e4a-4dfb-980b-9cff3b8c5fdf" /></a>
+
+
+
 -------------------------------------------------------------------------------------
 
 VIA BITCOIN: 
@@ -44,6 +50,7 @@ VIA Banking Channels (Pakistan)
 
 <div style="text-align: center;"><img width="350" height="425" alt="donations - PKIBAN NAYPAY" src="https://github.com/user-attachments/assets/c1dd8e30-214b-4c77-b434-daf360820391" />
 <p>BANK IBAN : PK33NAYA1234503212008025</p></div>
+
 
 
 
